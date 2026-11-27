@@ -11,11 +11,11 @@ to work offline.
 
 ## Product status
 
-- Windows 10 and Windows 11
-- 64-bit installer in preparation
-- 7-day trial planned for the first public release
-- Offline license activation
-- Public download link will be added when the installer is released
+- Available on the Microsoft Store as of 2026-11-28 (KST); first installation on a separate Windows PC confirmed by the developer.
+- 64-bit Windows 10 and Windows 11
+- Free download with a 7-day LAS/CSV export trial; a valid license is required for LAS/CSV export after the trial. Digitizing, project save/load and PNG export remain available.
+- Offline license activation; contact support for an evaluation license.
+- [Microsoft Store — CurveTrace](https://apps.microsoft.com/detail/9nqqr9985s32)
 
 ## Website
 
